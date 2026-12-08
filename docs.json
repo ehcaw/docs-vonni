@@ -105,6 +105,12 @@
         "openapi": "/api-reference/sample-bookstore.json"
       },
       "index",
+      "engineering/index",
+      "hr-people/index",
+      "it-security/index",
+      "onboarding/first-day",
+      "onboarding/tools/account-access",
+      "policies/index",
       {
         "group": "generated",
         "pages": [
